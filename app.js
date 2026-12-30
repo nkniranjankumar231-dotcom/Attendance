@@ -61,7 +61,7 @@ function exportCSV(){
   let csv = 'Name,ID,Type,Time,Distance,Lat,Lng\n' + records.map(r => `${r.name},${r.id},${r.type},${r.time},${r.distance},${r.lat},${r.lng}`).join('\n');
   const a = document.createElement('a'); a.href = URL.createObjectURL(new Blob([csv], {type:'text/csv'})); a.download = 'attendance.csv'; a.click();
 }
-function clearData(){ if(confirm('Saara data delete karein?')){ localStorage.removeItem('attendance'); renderList(); } }
+function clearData(){ if(confirm('Do you want to delete all data?')){ localStorage.removeItem('attendance'); renderList(); } }
 window.onload = () => {
   const s = getSettings();
   document.getElementById('officeLat').value = s.lat;
