@@ -17,7 +17,7 @@ function saveSettings(){
 function saveEmployee(){
   localStorage.setItem('empName', document.getElementById('empName').value);
   localStorage.setItem('empId', document.getElementById('empId').value);
-  alert('Employee save ho gaya!');
+  alert('The employee has been saved');
 }
 function getLocation(){
   if(!navigator.geolocation){ alert('GPS supported nahi hai'); return; }
